@@ -1,0 +1,6 @@
+.env
+static_data/
+__pycache__/
+*.pyc
+*.pyo
+.DS_Store
